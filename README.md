@@ -22,3 +22,6 @@
 ## Future Improvements
 - Convert to web app using Flask
 - Add notifications
+
+## Daily Update
+- Updated project today
